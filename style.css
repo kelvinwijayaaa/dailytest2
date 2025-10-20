@@ -1,0 +1,13 @@
+.heading {
+    font-weight: bold;
+    text-align: center;
+    color: white;
+}
+.body {
+    background-color: darkslateblue;
+}
+.pre {
+    font-family: 'Gill Sans', sans-serif;
+    color: greenyellow;
+    text-align: center;
+}
